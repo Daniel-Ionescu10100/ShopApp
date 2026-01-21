@@ -2,14 +2,16 @@ import { initializeApp } from "firebase/app";
 import { initializeFirestore } from "firebase/firestore";
 
 // 👇 PUNE DATELE REALE AICI (doar pentru test)
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyB7GUNQER2jkCxWGzDgrxkwje-NjKf3KE4",
-  authDomain: "shopchat-48c0a.firebaseapp.com",
-  projectId: "shopchat-48c0a",
-  storageBucket: "shopchat-48c0a.firebasestorage.app",
-  messagingSenderId: "893741054544",
-  appId: "1:893741054544:web:2c6222ee995c6a5a9daf55",
-  measurementId: "G-CW37R6H1QJ"
+  apiKey: "AIzaSyCb3cgf7UCgpoYyE12MMrItQNNxPhkBYO8",
+  authDomain: "shop-chat-a804e.firebaseapp.com",
+  projectId: "shop-chat-a804e",
+  storageBucket: "shop-chat-a804e.firebasestorage.app",
+  messagingSenderId: "835645572843",
+  appId: "1:835645572843:web:dcf301279dd5c002c1e0ae",
+  measurementId: "G-B5PVCXB1Y4"
 };
 const app = initializeApp(firebaseConfig);
 
